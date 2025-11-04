@@ -1,0 +1,74 @@
+package dominio;
+
+public class Seguros {
+
+    private int idSeguro;
+    private String descripcion;
+    private int idTipo;
+    private double costoContratacion;
+    private double costoAsegurado;
+  
+
+    
+    public Seguros() {
+
+    		this.idSeguro = 0;
+    	this.idSeguro = 0;
+        this.descripcion = "";
+        this.idTipo = 0;
+        this.costoContratacion = 0;
+        this.costoAsegurado = 0;
+    }
+    
+    
+    public Seguros(String descripcion, int idTipo, double costoContratacion, double costoAsegurado) {
+        this.idSeguro = 0;
+        this.descripcion = descripcion;
+        this.idTipo = idTipo;
+        this.costoContratacion = costoContratacion;
+        this.costoAsegurado = costoAsegurado;
+    }
+    
+ 
+
+ 
+    public int getIdSeguro() {
+        return idSeguro;
+    }
+
+    public void setIdSeguro(int idSeguro) {
+        this.idSeguro = idSeguro;
+    }
+
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    public void setDescripcion(String descripcion) {
+        this.descripcion = descripcion;
+    }
+
+    public int getIdTipo() {
+        return idTipo;
+    }
+
+    public void setIdTipo(int idTipo) {
+        this.idTipo = idTipo;
+    }
+
+    public double getCostoContratacion() {
+        return costoContratacion;
+    }
+
+    public void setCostoContratacion(double costoContratacion) {
+        this.costoContratacion = costoContratacion;
+    }
+
+    public double getCostoAsegurado() {
+        return costoAsegurado;
+    }
+
+    public void setCostoAsegurado(double costoAsegurado) {
+        this.costoAsegurado = costoAsegurado;
+    }
+}
